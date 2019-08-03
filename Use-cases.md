@@ -1,3 +1,5 @@
+This page presents the use cases, or functional requirements, of the system and the actors that will be involved in them.
+
 ## Actors
 
 - Citizen: any Greek citizen [abbreviation: C]
