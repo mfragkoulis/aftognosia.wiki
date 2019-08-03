@@ -5,5 +5,5 @@ One of the core capabilities of GSDC that is also explicitly stated in the [use 
 - UnitStructure (UnitId, SupervisingUnitId, VFT, VUT)
 - Employee (EmployeeId, FirstName, LastName, FatherName, MotherName, BirthDate, TaxId, VFT, VUT)
 - UnitEmployee (UnitId, EmployeeId, AssignmentId, ValidFromTimestamp, VUT)
-- Expenses (ExpenseId, OccuredOnDate, InsertedAtTimestamp, UnitId, EmployeeId, Amount)
+- Expenses (ExpenseId, OccuredOnDate, InsertedAtTimestamp, UnitId, EmployeeId, ExpenseDesignation, Amount)
 ```
